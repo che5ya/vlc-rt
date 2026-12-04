@@ -1,0 +1,36 @@
+VLC 3.0.24 for Windows ARM32 - test1
+
+This unofficial desktop player includes vlc.exe and the original VLC Qt UI.
+The user reported a successful initial execution test without errors on a
+Surface RT running Windows 10 RT Enterprise build 15035. Other videos and
+long-duration playback were not tested. Windows RT 8.1/8.0 remain targets.
+
+GET STARTED
+1. Extract the complete ZIP to a writable folder on your ARM32 device.
+   Do not run from inside the ZIP or copy vlc.exe without the other files.
+2. Run Play-Sample.cmd to open the eight-second color/motion pattern,
+   low-volume test tone and Korean subtitle sample.
+3. Check video, sound, subtitles, pause and seeking. Then use Start-VLC.cmd
+   and Media > Open File to try your own videos. vlc.exe also works directly.
+4. Close VLC before collecting logs/standard/REPORT.txt.
+5. If video is black or decoding fails, compare Play-Sample-Software.cmd.
+   Start-VLC-Software.cmd lets you choose your own file in this mode.
+   Software decoding with GDI display may be slower. Its report is in
+   logs/software/REPORT.txt.
+
+IF VLC DOES NOT START
+Record the exact Windows error message and attach any REPORT.txt produced.
+The development binaries are unsigned and depend on ARM32 UCRT/system APIs.
+The package does not include Microsoft's UCRT redistributable or change
+boot/security settings. Do not mix x86, x64 or ARM64 DLLs into this folder.
+
+SCOPE
+The package includes the desktop Qt UI, translations, FFmpeg H.264/AAC,
+MP4/MKV, SRT/ASS and Windows audio/video output plugins. Skins2, Lua online
+scripts, DVD navigation, DVB, Chromecast and automatic updates are disabled.
+Hardware decoding and long-duration stability still require device testing.
+
+SOURCE AND LICENSES
+Keep COPYING.txt, licenses/ and SOURCE.txt with the package. The same GitHub
+Release provides a corresponding-source archive and rebuild instructions.
+This is an independent build and is not endorsed by VideoLAN.

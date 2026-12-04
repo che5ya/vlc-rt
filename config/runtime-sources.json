@@ -1,0 +1,16 @@
+{
+  "llvm_mingw": {
+    "repository": "https://github.com/mstorsjo/llvm-mingw.git",
+    "tag": "20261202",
+    "commit": "10242c0ae0aa9b25d29b26065d04165da17d1f90"
+  },
+  "mingw_w64": {
+    "repository": "https://github.com/mingw-w64/mingw-w64.git",
+    "commit": "44440eafbd82db5accf0d0adb7ae07caf405a816"
+  },
+  "llvm": {
+    "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/llvm-project-23.1.7.src.tar.xz",
+    "file": "llvm-project-23.1.7.src.tar.xz",
+    "sha256": "dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c"
+  }
+}

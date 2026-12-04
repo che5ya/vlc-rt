@@ -1,0 +1,6 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.cmd text eol=crlf
+# Preserve third-party notices verbatim, including upstream whitespace.
+licenses/** -text -whitespace

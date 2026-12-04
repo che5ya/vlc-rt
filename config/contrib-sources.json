@@ -1,0 +1,135 @@
+[
+  {
+    "file": "ffmpeg-8.1.2.tar.xz",
+    "sha512": "b3adc16fe426217bb607da01c4137cee0a9788fc08e077874336db185d2b7287746a7dc94cf0181ea92cd8afcdb06094ee9456e2986112354f84538cb9a5ed0b",
+    "upstream_checksum_files": [
+      "contrib/src/ffmpeg/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "fontconfig-2.12.3.tar.gz",
+    "sha512": "b17725c028be1c5e6f76c136b0ed7db1be7694cbbf217310083512708e05cdc1a824427f89082e6ef259c10297900f26cbe899f7c5762e7662855739f3eff5ea",
+    "upstream_checksum_files": [
+      "contrib/src/fontconfig/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "freetype-2.14.3.tar.xz",
+    "sha512": "43de86ea70b4b47f6efaae67f3440f65a24ffac29dc6d11203a9764e4f1a749ce1ba7645acd23525220b3ba12ddad8687b962b9f1254e2c0a86070854e85d5a0",
+    "upstream_checksum_files": [
+      "contrib/src/freetype2/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "fribidi-1.0.12.tar.xz",
+    "sha512": "cd624f519b270303e89139ced4020115abe3b6a0d774ba57f17fa69c6036edebd76c635a42c468786e76c6ffb0c7d63b435cd2663bc2fba08dec405840dd8e49",
+    "upstream_checksum_files": [
+      "contrib/src/fribidi/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "gettext-0.26.tar.xz",
+    "sha512": "544e41c9390695df1c21542842e9ca027a03cb7d4045d8cd759dec1a3dfb624aae900751b458bdb31d6454b37c40c474a952059b884555a03c7c95d6d0e687b1",
+    "upstream_checksum_files": [
+      "contrib/src/gettext/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "harfbuzz-14.2.1.tar.xz",
+    "sha512": "481dca68900e57895d3671baf0595c2d3a26f4f08d0db5662e83089f0d0ff6dc0c28c64c2811eb0f812b0525ed428e90db44f091a88bef47ace2f97d8285b013",
+    "upstream_checksum_files": [
+      "contrib/src/harfbuzz/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "libass-0.17.5.tar.xz",
+    "sha512": "b9e06023e9f5760ba1946f8dbcd8c411908bc6c77030099098f8252edabd31c98a6523cffb7cccf7b62e12bb374d136600a98e29a7916ccc218100ff694bfb7c",
+    "upstream_checksum_files": [
+      "contrib/src/ass/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "libebml-1.4.6.tar.xz",
+    "sha512": "86b469a1c1352e9ea6f581267ab8fc357575f2e410a3a732b12203575744667b152c135cf314978500d6a19fac4ef4015b89fdcfcca43f5bfc49f63e27ecbce2",
+    "upstream_checksum_files": [
+      "contrib/src/ebml/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "libgsm_1.0.13.tar.gz",
+    "sha512": "0d0cf9e1e81e64cd84f588c1e4f0cb74b849d45e41fdebf860f63588084c73c7c5198bfe73a6c976bda5735ee516661d3db00afbb5cc5886a7ee3a7b31d673aa",
+    "upstream_checksum_files": [
+      "contrib/src/gsm/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "libiconv-1.17.tar.gz",
+    "sha512": "18a09de2d026da4f2d8b858517b0f26d853b21179cf4fa9a41070b2d140030ad9525637dc4f34fc7f27abca8acdc84c6751dfb1d426e78bf92af4040603ced86",
+    "upstream_checksum_files": [
+      "contrib/src/iconv/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "libmatroska-1.7.2.tar.xz",
+    "sha512": "86b21a0ff3e5149a2824a9f21f9460179d02aecf477f2b9f1f92ce2f991033bd0cb209d81a4aeee2c0c5ffc193dac57a84dd4f529939b12c900f2cfb881618fb",
+    "upstream_checksum_files": [
+      "contrib/src/matroska/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "libpng-1.6.58.tar.xz",
+    "sha512": "5937d6409d7ad564c9dba7969c5d39eea8bbc01936f433bf5936c872ec290dea353783f89bded91e124b3b3b15518320097de365acd3b0bcc922a0e90c94adc8",
+    "upstream_checksum_files": [
+      "contrib/src/png/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "libxml2-2.15.3.tar.xz",
+    "sha512": "6f7f1aabd012454553e851bd1ee548fbd14d21c576f2b2ab9eeedab3dfba51392083f74b34f060e9b538baeea212cdb462b8669c214c711771fb9a897fdc1c60",
+    "upstream_checksum_files": [
+      "contrib/src/libxml2/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "mingw-w64-v14.0.0.tar.bz2",
+    "sha512": "17378a0e2abbbb688468a78cb0ba261f9001a1bc6e7d0270c24c4b8b13e5c6513e8fb8e617d08102fbc772c288ad81ec3a43ca756ed28f17cc5543f717a8bb6d",
+    "upstream_checksum_files": [
+      "contrib/src/mingw64/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "openjpeg-2.5.4.tar.gz",
+    "sha512": "702a10e20caaf8209684ded7c9fcf32f5ba6a972cf2d9fcf2611cdc6a446d2c3bb60324205758e6b6f92278c8cf4ef0fbae511e6ffb45ed6e8df514db0c6ab25",
+    "upstream_checksum_files": [
+      "contrib/src/openjpeg/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "qt-5.6.3.tar.xz",
+    "sha512": "19b505b6afb394a85dd27decf892fb7dccef89d33a41df458a9905d32a6dde23e76c11db9214bfaa7d9bddf48959d1579fad217d96d85333fdac94608c46389c",
+    "upstream_checksum_files": [
+      "contrib/src/qt/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "qtsvg-5.6.3.tar.xz",
+    "sha512": "449c0b003f528af4a57334056dd3a8087e1a381db70ec7ad320aa662a28016ee4f3d644a262125509bd35c7d7630119f629b923826a1c87d38bde570e6b60bfb",
+    "upstream_checksum_files": [
+      "contrib/src/qtsvg/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "utfcpp-3.2.5.tar.gz",
+    "sha512": "1ce12c8158a2f3bcddec104ceacedaea4031b4c88fc0fa1f1fae8dfa8df81c846861df9d01e8f294d79b9e4ab8c51bd1289f404eed24d07abc760688fee13090",
+    "upstream_checksum_files": [
+      "contrib/src/utfcpp/SHA512SUMS"
+    ]
+  },
+  {
+    "file": "zlib-1.3.2.tar.xz",
+    "sha512": "cf3d49fbabddc57cca99858feeca8f910e9de42a16014cddd406814d2d24ee33fee2af3805d7efbb1b04b05f55818092b000daf82502b675df65f2512c353f73",
+    "upstream_checksum_files": [
+      "contrib/src/zlib/SHA512SUMS"
+    ]
+  }
+]
