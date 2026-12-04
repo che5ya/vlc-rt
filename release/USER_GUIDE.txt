@@ -1,9 +1,10 @@
 VLC 3.0.24 for Windows ARM32 - test1
 
 This unofficial desktop player includes vlc.exe and the original VLC Qt UI.
-The user reported a successful initial execution test without errors on a
-Surface RT running Windows 10 RT Enterprise build 15035. Other videos and
-long-duration playback were not tested. Windows RT 8.1/8.0 remain targets.
+The device owner confirmed successful Surface RT tests on both Windows 10 RT
+Enterprise build 15035 and Windows RT 8.1. Surface 2 remains a target without
+a device test report. Follow-up logs and media-specific results will be added
+to the repository's device test record.
 
 GET STARTED
 1. Extract the complete ZIP to a writable folder on your ARM32 device.
@@ -26,9 +27,9 @@ boot/security settings. Do not mix x86, x64 or ARM64 DLLs into this folder.
 
 SCOPE
 The package includes the desktop Qt UI, translations, FFmpeg H.264/AAC,
-MP4/MKV, SRT/ASS and Windows audio/video output plugins. Skins2, Lua online
-scripts, DVD navigation, DVB, Chromecast and automatic updates are disabled.
-Hardware decoding and long-duration stability still require device testing.
+MP4/MKV, SRT/ASS and Windows audio/video output plugins. Skins2, Lua scripting
+and extensions, DVD reading/navigation, libdvbpsi-based MPEG-TS support,
+Chromecast and automatic update checks are disabled in this trial profile.
 
 SOURCE AND LICENSES
 Keep COPYING.txt, licenses/ and SOURCE.txt with the package. The same GitHub

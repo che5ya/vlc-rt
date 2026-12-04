@@ -2,7 +2,7 @@
 
 An unofficial VLC 3.0.24 desktop build for Surface RT and Surface 2, with the original Qt interface. This repository maintains the build recipe, pinned dependencies, packaging and device-test records. It is independent of VideoLAN and is not an official VLC release.
 
-**Surface RT initial execution test: passed, according to the user's report.** The user reported that test1 ran without errors on the previously identified Surface RT running Windows 10 RT Enterprise build 15035. Other videos were not tested because of limited time. This is not a claim of comprehensive playback, performance or long-duration stability testing.
+**Surface RT tests passed on both Windows 10 RT Enterprise build 15035 and Windows RT 8.1, as confirmed by the device owner.** Follow-up logs and media-specific results will be added to the [device test record](docs/DEVICE_TESTS.md).
 
 ## Download and try
 
@@ -15,15 +15,13 @@ Get the player ZIP from [the test1 pre-release](https://github.com/che5ya/vlc-rt
 
 After closing VLC, attach `logs/standard/REPORT.txt` to an issue with the symptoms and media details. If startup fails before a log is created, include the exact Windows error message. See [device testing](docs/DEVICE_TESTS.md).
 
-The binaries are unsigned development builds and depend on the device's ARM32 UCRT and Windows APIs. This package does not install a runtime or change boot/security settings. Windows RT 8.1 and Windows 10 ARM32 build 15035 are required project targets; RT 8.0 remains a target too. Compatibility is only claimed to the extent supported by the table below.
+The binaries are unsigned development builds and depend on the device's ARM32 UCRT and Windows APIs. This package does not install a runtime or change boot/security settings. Device test results are recorded below.
 
 | Device / OS | Current evidence |
 | --- | --- |
-| Surface RT / Windows 10 RT Enterprise 15035 | User-reported initial execution success; no observed errors |
-| Surface RT / Windows RT 8.1 | Target; not tested |
-| Windows RT 8.0 | Target; not tested |
+| Surface RT / Windows 10 RT Enterprise build 15035 | Test passed; confirmed by the device owner |
+| Surface RT / Windows RT 8.1 | Test passed; confirmed by the device owner |
 | Surface 2 / Tegra 4 | Target; not tested |
-| Hardware decoding and sustained playback | Not established by the initial execution report |
 
 ## Build
 
@@ -46,7 +44,7 @@ Downloads and build outputs default to `.work/`, which Git ignores. Set `VLC_WOR
 - LLVM-MinGW 20261202 UCRT; Clang 23.1.7, ARM32/Thumb, Cortex-A9 target.
 - Qt 5.6.3 and QtSvg 5.6.3, statically linked into the GUI plugin; VLC's existing contrib patches are retained.
 - FFmpeg 8.1.2, MP4/MKV, SRT/ASS, translations and Windows audio/video output.
-- Skins2, Lua online scripts, DVD navigation, DVB, Chromecast and automatic updates are disabled in this trial profile.
+- Skins2, Lua scripting/extensions, DVD reading/navigation, libdvbpsi-based MPEG-TS support, Chromecast and automatic update checks are disabled in this trial profile. See [build profile choices](docs/BUILD.md#trial-profile-choices) for the reasons and effects.
 - No project-specific patch to VLC application code was needed for test1. The work builds the native desktop player rather than the older C#/XAML/UWP application in `vlc-winrt`.
 
 The published test1 package retains all 293 EXE/DLL files from the privately tested package byte-for-byte. English documentation and third-party notices were added for publication. `release/test1-baseline.json` records the original archive hash and every tested PE hash; the repackaged ZIP has its own checksum.

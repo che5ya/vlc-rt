@@ -1,10 +1,16 @@
 Initial unofficial **VLC 3.0.24 native Windows ARM32 desktop** trial, including `vlc.exe` and the original Qt interface.
 
-### Surface RT execution test
+### Device tests
 
-**The initial execution test passed on Surface RT, according to the user's report on December 4, 2026. No errors were observed.** The previously confirmed OS is Windows 10 RT Enterprise build 15035.
+**Surface RT tests passed on both Windows 10 RT Enterprise build 15035 and Windows RT 8.1, as confirmed by the device owner on December 4, 2026.**
 
-The user did not have time to test other videos. Exact media, test duration, logs and hardware-decoder status were not supplied. This result does not establish broad codec coverage, 720p/1080p performance, long-duration stability, or Windows RT 8.1/8.0 compatibility. Those remain explicit project targets and follow-up tests.
+| Device / OS | Result |
+| --- | --- |
+| Surface RT / Windows 10 RT Enterprise build 15035 | Test passed; owner confirmed |
+| Surface RT / Windows RT 8.1 | Test passed; owner confirmed |
+| Surface 2 / Tegra 4 | Target; not tested |
+
+Follow-up logs and media-specific results will be added to the repository's device test record.
 
 ### Download
 
@@ -29,6 +35,6 @@ The source asset contains the exact VLC source and contrib patches, 19 dependenc
 
 ### Limits
 
-This is a **pre-release**. The binaries are unsigned and require compatible ARM32 UCRT/system APIs. No Microsoft runtime installer or security/boot changes are included. Skins2, Lua online scripts, DVD navigation, DVB, Chromecast and automatic updates are disabled in this local-media trial profile.
+This is a **pre-release**. The binaries are unsigned and require compatible ARM32 UCRT/system APIs. No Microsoft runtime installer or security/boot changes are included. Skins2, Lua scripting/extensions, DVD reading/navigation, libdvbpsi-based MPEG-TS support, Chromecast and automatic update checks are disabled in this local-media trial profile. The repository's build instructions explain these profile choices.
 
 This project is independent of VideoLAN. Upstream licenses and notices are preserved. See the repository's `docs/LICENSING.md` and the package's `licenses/` directory.

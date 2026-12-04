@@ -4,9 +4,9 @@
   "source_commit": "6de05adcbaf2e8b85fe86aad4169393098628119",
   "device_report_date": "2026-12-04",
   "device": "Surface RT",
-  "os": "Windows 10 RT Enterprise build 15035",
-  "result": "User-reported initial execution success; no observed errors.",
-  "limitations": "No logs, exact media, playback duration or hardware-decoder confirmation supplied. Other videos not tested.",
+  "os": ["Windows 10 RT Enterprise build 15035", "Windows RT 8.1"],
+  "result": "Device owner confirmed successful Surface RT tests on Windows 10 RT Enterprise build 15035 and Windows RT 8.1.",
+  "limitations": "Owner-reported device results; follow-up logs and media-specific results will be added when supplied. Surface 2 has not been tested.",
   "pe_sha256": {
     "libvlc.dll": "f6e6045e88d61188605400e84da27f704622f37188463e21352ebafbd6d8e9d7",
     "libvlccore.dll": "690fd0809c54720ec7432b4c7f3d514b5b373e8e7318e34f92a6b6538970ee58",

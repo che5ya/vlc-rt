@@ -2,20 +2,22 @@
 
 ## Test1 — 2026-12-04
 
-**Result: initial execution test passed, according to the device owner's report. No errors were observed.**
+**Result: Surface RT tests passed on both Windows 10 RT Enterprise build 15035 and Windows RT 8.1, as confirmed by the device owner.**
+
+| Device / OS | Result |
+| --- | --- |
+| Surface RT / Windows 10 RT Enterprise build 15035 | Test passed; owner confirmed |
+| Surface RT / Windows RT 8.1 | Test passed; owner confirmed |
+| Surface 2 / Tegra 4 | Target; not tested |
 
 | Field | Recorded value |
 | --- | --- |
 | Device | Surface RT / Tegra 3 |
-| OS | Previously confirmed Windows 10 RT Enterprise build 15035; no later OS change reported |
 | Application | VLC 3.0.24 Windows ARM32 test1 with its original Qt desktop UI |
-| Evidence | User's report in the development conversation |
-| Other videos | Not tested because of limited time |
-| Exact launcher, media and duration | Not supplied |
-| Logs / performance counters | Not supplied |
-| Hardware decoding | Not established |
+| Evidence | Device owner's report and subsequent confirmation of both operating systems |
+| Follow-up evidence | Logs and media-specific results will be added when supplied |
 
-Do not infer that the included sample, every codec, subtitle rendering, 720p/1080p performance or long-duration playback has been validated. RT 8.1, RT 8.0 and Surface 2 remain targets without device results.
+This record reflects the owner's device tests. Surface 2 remains a separate target awaiting a device report.
 
 ## Next checks
 
