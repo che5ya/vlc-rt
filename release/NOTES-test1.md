@@ -2,15 +2,17 @@ Initial unofficial **VLC 3.0.24 native Windows ARM32 desktop** trial, including 
 
 ### Device tests
 
-**Surface RT tests passed on both Windows 10 RT Enterprise build 15035 and Windows RT 8.1, as confirmed by the device owner on December 4, 2026.**
+**Surface RT testing passed on Windows 10 RT Enterprise build 15035. Windows RT 8.1 is awaiting a retest after system updates.** On December 5, 2026, the owner reported a missing UCRT DLL after downgrading to RT 8.1, while Windows updates were incomplete. This supersedes the earlier RT 8.1 success entry.
 
 | Device / OS | Result |
 | --- | --- |
 | Surface RT / Windows 10 RT Enterprise build 15035 | Test passed; owner confirmed |
-| Surface RT / Windows RT 8.1 | Test passed; owner confirmed |
+| Surface RT / Windows RT 8.1 | Missing UCRT DLL during startup; system updates incomplete; retest pending |
 | Surface 2 / Tegra 4 | Target; not tested |
 
 Follow-up logs and media-specific results will be added to the repository's device test record.
+
+For the reported `api-ms-win-crt-stdio-l1-1-0.dll` error on RT 8.1, complete the applicable Windows updates and restart before retesting. The player requires an OS-compatible ARM32 UCRT; x86, x64 and ARM64 runtime packages do not match it. Resolving this dependency alone does not establish full player compatibility.
 
 ### Download
 
