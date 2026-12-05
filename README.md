@@ -2,7 +2,7 @@
 
 An unofficial VLC 3.0.24 desktop build for Surface RT and Surface 2, with the original Qt interface. This repository maintains the build recipe, pinned dependencies, packaging and device-test records. It is independent of VideoLAN and is not an official VLC release.
 
-**Surface RT testing passed on Windows 10 RT Enterprise build 15035. Windows RT 8.1 is awaiting a retest after system updates.** On December 5, 2026, the owner reported a missing UCRT DLL after downgrading to RT 8.1, while Windows updates were still incomplete. This supersedes the earlier RT 8.1 success entry. See the [device test record](docs/DEVICE_TESTS.md).
+**The device owner confirmed that VLC test1 works on Surface RT with Windows 10 RT Enterprise build 15035 and with Windows RT 8.1 after installing the ARM32 Universal C Runtime update (KB2999226).**
 
 ## Download and try
 
@@ -15,12 +15,12 @@ Get the player ZIP from [the test1 pre-release](https://github.com/che5ya/vlc-rt
 
 After closing VLC, attach `logs/standard/REPORT.txt` to an issue with the symptoms and media details. If startup fails before a log is created, include the exact Windows error message. See [device testing](docs/DEVICE_TESTS.md).
 
-The binaries are unsigned development builds and depend on the device's ARM32 UCRT and Windows APIs. This package does not install a runtime or change boot/security settings. Device test results are recorded below.
+The binaries are unsigned development builds and depend on the device's ARM32 UCRT and Windows APIs. This package does not install a runtime or change boot/security settings. If RT 8.1 reports a missing `api-ms-win-crt-*` DLL, install KB2999226 using the instructions in the [device test record](docs/DEVICE_TESTS.md#rt-81-ucrt-update).
 
 | Device / OS | Current evidence |
 | --- | --- |
 | Surface RT / Windows 10 RT Enterprise build 15035 | Test passed; confirmed by the device owner |
-| Surface RT / Windows RT 8.1 | Startup blocked by missing UCRT while system updates are incomplete; retest pending |
+| Surface RT / Windows RT 8.1 | Test passed after installing KB2999226 |
 | Surface 2 / Tegra 4 | Target; not tested |
 
 ## Build

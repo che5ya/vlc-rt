@@ -1,11 +1,9 @@
 VLC 3.0.24 for Windows ARM32 - test1
 
 This unofficial desktop player includes vlc.exe and the original VLC Qt UI.
-The device owner confirmed successful Surface RT testing on Windows 10 RT
-Enterprise build 15035. After downgrading to Windows RT 8.1, startup reported
-a missing UCRT DLL while system updates were incomplete (December 5, 2026).
-RT 8.1 is awaiting a retest after updates; this supersedes the earlier success
-entry. Surface 2 remains a target without a device test report.
+The device owner confirmed that VLC test1 works on Surface RT with Windows 10
+RT Enterprise build 15035 and with Windows RT 8.1 after installing KB2999226.
+Surface 2 is a target awaiting device testing.
 
 GET STARTED
 1. Extract the complete ZIP to a writable folder on your ARM32 device.
@@ -25,10 +23,10 @@ Record the exact Windows error message and attach any REPORT.txt produced.
 The development binaries are unsigned and depend on ARM32 UCRT/system APIs.
 The package does not include Microsoft's UCRT redistributable or change
 boot/security settings. Do not mix x86, x64 or ARM64 DLLs into this folder.
-For a missing api-ms-win-crt-* DLL on RT 8.1, complete the applicable Windows
-updates, restart and retest. A compatible ARM32 UCRT installation addresses
-the missing-runtime prerequisite; other startup issues may still need checking.
-Do not download individual DLLs from third-party DLL sites.
+If RT 8.1 reports a missing api-ms-win-crt-* DLL, install the ARM32 Universal
+C Runtime update KB2999226 and restart. KB2919355 is a prerequisite. Use
+Windows8.1-KB2999226-arm.msu from Microsoft's WindowsUCRT.zip.
+https://www.microsoft.com/en-us/download/details.aspx?id=48234
 
 SCOPE
 The package includes the desktop Qt UI, translations, FFmpeg H.264/AAC,

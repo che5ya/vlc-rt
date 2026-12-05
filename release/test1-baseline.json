@@ -5,8 +5,8 @@
   "device_report_date": "2026-12-05",
   "device": "Surface RT",
   "os": ["Windows 10 RT Enterprise build 15035", "Windows RT 8.1"],
-  "result": "Surface RT: Windows 10 RT Enterprise build 15035 test passed. Windows RT 8.1 startup reports missing api-ms-win-crt-stdio-l1-1-0.dll while system updates are incomplete; retest pending.",
-  "limitations": "The December 5 RT 8.1 report supersedes the earlier success entry. Updates and ARM32 UCRT availability must be checked before retesting. Surface 2 has not been tested.",
+  "result": "The device owner confirmed that VLC test1 works on Surface RT with Windows 10 RT Enterprise build 15035 and with Windows RT 8.1 after installing KB2999226.",
+  "limitations": "Results reflect the Surface RT device owner's tests. Media-specific results and logs were not supplied. Surface 2 has not been tested.",
   "pe_sha256": {
     "libvlc.dll": "f6e6045e88d61188605400e84da27f704622f37188463e21352ebafbd6d8e9d7",
     "libvlccore.dll": "690fd0809c54720ec7432b4c7f3d514b5b373e8e7318e34f92a6b6538970ee58",
